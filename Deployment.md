@@ -7,21 +7,21 @@ A `.json`configuration file named `config.json` is necessary in order to run the
     {
         "TestGuildId": "{TestGuildId}"
     }
-    BotInformation":
+    "BotInformation":
     {
         "BotName":"{Name of the bot}",
         "BotInformationUrl": "{URL where more information can be retrieved about the bot}",
         "AuthorInformation":
         {
             "AuthorName":"Soup",
-            "AuthorAvatarUrl": {The url of the avatar},
-            "AuthorUrl":  {The url of the author}
+            "AuthorAvatarUrl": "{The url of the author's avatar}",
+            "AuthorUrl":  "{The url of the author}"
         }
     },
 }
 ```
 
-#Description of the json file
+# Description of the json file
 The configuration file contains the following elements:
 
 ## Token (mandatory)
