@@ -1,7 +1,7 @@
 # `/help`
 Displays the available commands for the bot. An example:
 
-![](https://github.com/SH-Tang/RecipeBot/blob/feature/documentation/docs/Wiki/Features/HelpCommand.png)
+![](https://github.com/SH-Tang/RecipeBot/blob/master/docs/Wiki/Features/HelpCommand.png)
 
 The following information:
 
@@ -38,7 +38,7 @@ with the following colour features:
 
 Light mode             |  Dark mode
 :-------------------------:|:-------------------------:
-![](https://github.com/SH-Tang/RecipeBot/blob/feature/documentation/docs/Wiki/Features/LightMode.png) | ![](https://github.com/SH-Tang/RecipeBot/blob/feature/documentation/docs/Wiki/Features/DarkMode.png)
+![](https://github.com/SH-Tang/RecipeBot/blob/master/docs/Wiki/Features/LightMode.png) | ![](https://github.com/SH-Tang/RecipeBot/master/documentation/docs/Wiki/Features/DarkMode.png)
 
 # Limitations
 As the RecipeBot makes use of the Discord API, the following limitations apply. The bot will return an error as an ephemeral message when the bot cannot succesfully respond.
