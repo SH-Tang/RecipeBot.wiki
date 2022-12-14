@@ -25,3 +25,7 @@ The following categories are supported:
 * Other
 
 with the following colour features:
+
+| Light mode | Dark mode |
+|------------|-----------|
+| [[https://github.com/SH-Tang/RecipeBot/blob/feature/documentation/docs/Wiki/Categories/LightMode.png|Light mode]]            | [[https://github.com/SH-Tang/RecipeBot/blob/feature/documentation/docs/Wiki/Categories/DarkMode.png|Dark mode]] |
