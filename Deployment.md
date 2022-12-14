@@ -13,7 +13,7 @@ A `.json`configuration file named `config.json` is necessary in order to run the
         "BotInformationUrl": "{URL where more information can be retrieved about the bot}",
         "AuthorInformation":
         {
-            "AuthorName":"Soup",
+            "AuthorName": "{Author name}",
             "AuthorAvatarUrl": "{The url of the author's avatar}",
             "AuthorUrl":  "{The url of the author}"
         }
