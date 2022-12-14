@@ -1,7 +1,16 @@
 The RecipeBot contains the following features:
 
-# `/info`
-Displays the information about the bot when invoked.
+# `/help`
+Displays the available commands for the bot. An example:
+
+![](https://github.com/SH-Tang/RecipeBot/blob/feature/documentation/docs/Wiki/Features/HelpCommand.png)
+
+The following information:
+
+* Author name, avatar and URL redirect when the author name is clicked on
+* The URL redirect when the "Available commands for..." is clicked on
+
+are configurable by the `BotInformation` section as documented by [Deployment](https://github.com/SH-Tang/RecipeBot/wiki/Deployment#botinformation-optional).
 
 # `/recipe`
 This command is invoked by providing a mandatory recipe category and an optional image as an attachment. A dialog spawns once the invocation is succesful and the dialog allows the user to provide the following data for their recipe:
