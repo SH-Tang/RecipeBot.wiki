@@ -6,8 +6,8 @@ The `/recipe` command is invoked by providing a mandatory recipe category and an
 * The title
 * The ingredients
 * The cooking steps
-* (Optional) Additional notes
-* (Optional) Tags
+* _(Optional)_ Additional notes
+* _(Optional)_ Tags
 
 ## Categorising
 The user invoking the `/recipe` command is required to submit a recipe category. This category is subsequently used to format the embed text box message as an indication. 
