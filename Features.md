@@ -1,7 +1,10 @@
 The RecipeBot contains the following features:
 
-# Recipe Command
-The `/recipe` command is invoked by providing a mandatory recipe category and an optional image as an attachment. A dialog spawns once the invocation is succesful and the dialog allows the user to provide the following data for their recipe:
+# `/info`
+Displays the information about the bot when invoked.
+
+# `/recipe`
+This command is invoked by providing a mandatory recipe category and an optional image as an attachment. A dialog spawns once the invocation is succesful and the dialog allows the user to provide the following data for their recipe:
 
 * The title
 * The ingredients
@@ -28,4 +31,4 @@ with the following colour features:
 
 Light mode             |  Dark mode
 :-------------------------:|:-------------------------:
-![](https://github.com/SH-Tang/RecipeBot/blob/feature/documentation/docs/Wiki/Categories/LightMode.png) | ![](https://github.com/SH-Tang/RecipeBot/blob/feature/documentation/docs/Wiki/Categories/DarkMode.png)
+![](https://github.com/SH-Tang/RecipeBot/blob/feature/documentation/docs/Wiki/Features/LightMode.png) | ![](https://github.com/SH-Tang/RecipeBot/blob/feature/documentation/docs/Wiki/Features/DarkMode.png)
