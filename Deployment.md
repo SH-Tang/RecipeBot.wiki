@@ -38,5 +38,5 @@ This is the Discord token as provided by the Discord Developer portal
 | BotName | Name of the bot |
 | BotInformationUrl | The url for more information about the bot when the `/info` command is invoked
 | AuthorInformation.AuthorName | The name of the author of the bot that should be displayed when the `/info` command is invoked |
-| AuthorInformation.AuthorAvatarUrl| The url of the author's avator that should be displayed when the `/info` command is invoked |
+| AuthorInformation.AuthorAvatarUrl| The url of the author's avatar that should be displayed when the `/info` command is invoked |
 | AuthorInformation.AuthorUrl | The url of the author of the bot that should be redirected to when the `/info` command is invoked |
