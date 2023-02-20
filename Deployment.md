@@ -18,6 +18,10 @@ A `.json`configuration file named `config.json` is necessary in order to run the
             "AuthorUrl":  "{The url of the author}"
         }
     },
+    "ConnectionStrings":
+    {
+        "DefaultConnection": "Data Source={File path to the SQLite database}"
+    }
 }
 ```
 
@@ -25,7 +29,12 @@ A `.json`configuration file named `config.json` is necessary in order to run the
 The configuration file contains the following elements:
 
 ## Token (mandatory)
-This is the Discord token as provided by the Discord Developer portal
+This is the Discord token as provided by the Discord Developer portal.
+
+## ConnectionString (mandatory)
+| Key | Description |
+|---|---|
+| DefaultConnection | Set this to the path of the SQLite database to store and retrieve the data from. In case the database does not exist, the database is created by the application. |
 
 ## CommandOptions (optional)
 | Key | Description |
