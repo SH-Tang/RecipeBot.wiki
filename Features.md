@@ -75,6 +75,8 @@ Similar to the `/recipe-list` command, but filters the available recipes based o
 # `/recipe-get`
 Retrieves a single recipe based on a given recipe id. This command returns an error message when the id does not exist. To list all the available ids, use the `/recipe-list` or its variants.
 
+Do note that while the `/recipe` command accepts an image attachment as an argument, this command is not able to retrieve the saved image associated with the recipe. The command will only return the text fields.
+
 # `/tag-list`
 Lists all the tags that are saved: 
 
