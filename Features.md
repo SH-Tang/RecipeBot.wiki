@@ -66,10 +66,10 @@ Lists all the saved recipes:
 # `/recipe-list-by-category`
 Similar to the `/recipe-list` command, but filters the available recipes based on the category.
 
-# `recipe-list-by-tag`
+# `/recipe-list-by-tag`
 Similar to the `/recipe-list` command, but filters the available recipes based on the tag. Use the `/tag-list` command to retrieve all available tags to filter on.
 
-# `recipe-list-by-tag-id`
+# `/recipe-list-by-tag-id`
 Similar to the `/recipe-list` command, but filters the available recipes based on the tag id. Use the `/tag-list` command to retrieve all available tag ids to filter on.
 
 # `/recipe-get`
