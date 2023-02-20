@@ -3,10 +3,14 @@ A `.json`configuration file named `config.json` is necessary in order to run the
 ```json
 {
     "Token": "{Your Discord token for the Bot}",
+    "ConnectionStrings":
+    {
+        "DefaultConnection": "Data Source={File path to the SQLite database}"
+    },
     "CommandOptions":
     {
         "TestGuildId": "{TestGuildId}"
-    }
+    },
     "BotInformation":
     {
         "BotName":"{Name of the bot}",
@@ -17,10 +21,6 @@ A `.json`configuration file named `config.json` is necessary in order to run the
             "AuthorAvatarUrl": "{The url of the author's avatar}",
             "AuthorUrl":  "{The url of the author}"
         }
-    },
-    "ConnectionStrings":
-    {
-        "DefaultConnection": "Data Source={File path to the SQLite database}"
     }
 }
 ```
