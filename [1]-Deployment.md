@@ -25,23 +25,20 @@ A `.json`configuration file named `config.json` is necessary in order to run the
 }
 ```
 
-# Description of the json file
-The configuration file contains the following elements:
-
-## Token (mandatory)
+# Token (mandatory)
 This is the Discord token as provided by the Discord Developer portal.
 
-## ConnectionString (mandatory)
+# ConnectionString (mandatory)
 | Key | Description |
 |---|---|
 | DefaultConnection | Set this to the path of the SQLite database to store and retrieve the data from. In case the database does not exist, the database is created by the application. |
 
-## CommandOptions (optional)
+# CommandOptions (optional)
 | Key | Description |
 |---|---|
 | TestGuildId | Set this to a Discord channel to immediately test the bot and its slash commands. Global commands take an hour to register |
 
-## BotInformation (optional)
+# BotInformation (optional)
 | Key | Description |
 |---|---|
 | BotName | Name of the bot |
