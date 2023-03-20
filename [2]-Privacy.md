@@ -7,7 +7,7 @@
 # General
 To retrieve recipes, the *Bot* stores data from the commands. The *Author* offers the *Bot* as is, which means:
 
-- There are no compiled binaries available, *Bot Administrators* wanting to deploy their version of the *Bot* can refer to [Placeholder deployment], the [Discord Developer Portal](https://discord.com/developers/docs/intro) and the [Discord.Net](https://github.com/discord-net/Discord.Net) documentation.
+- There are no compiled binaries available, *Bot Administrators* wanting to deploy their version of the *Bot* can refer to [Deployment Instructions](https://github.com/SH-Tang/RecipeBot/wiki/%5B1%5D-Deployment), the [Discord Developer Portal](https://discord.com/developers/docs/intro) and the [Discord.Net](https://github.com/discord-net/Discord.Net) documentation.
 - The *Bot* itself is not hosted by the *Author* and is not available to use in any Discord server without compiling and running your own instance.
 - The *Bot* is intended to be used as a private instance. The *Bot* does not keep track of the Discord Server Ids where the information is coming from. As a consequence, the data could be acccessible by any server the *Bot* is active in when it is hosted as a public instance.
 
