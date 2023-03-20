@@ -30,6 +30,6 @@ The information is needed for the functionality of the *Bot*. The functionality 
 
 # Can (personal) information be removed?
 
-The *Bot* currently does not provide any functionality for the *User*, Discord server admins or *Bot administrators* of their own *Bot* instance to remove data by means of a command. 
+The *Bot* currently does not provide any functionality for the *User*, Discord server admins or *Bot Administrators* of their own *Bot* instance to remove data by means of a command. 
 
 This functionality will be implemented in [Milestone #4](https://github.com/SH-Tang/RecipeBot/milestone/4).
