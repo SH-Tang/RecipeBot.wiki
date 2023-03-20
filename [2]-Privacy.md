@@ -28,8 +28,8 @@ The information is needed for the functionality of the *Bot*. The functionality 
 - Retrieving (a collection of) recipes by a specific *User*.
 - Displaying a retrieved specific recipe.
 
-# Can (personal) information be removed?
+# Can (personal) information be modified or removed?
 
-The *Bot* currently does not provide any functionality for the *User*, Discord server admins or *Bot Administrators* of their own *Bot* instance to remove data by means of a command. 
+The *Bot* currently does not provide any functionality for the *User*, Discord server admins or *Bot Administrators* of their own *Bot* instance to modify or remove data by means of a command. 
 
 This functionality will be implemented in [Milestone #4](https://github.com/SH-Tang/RecipeBot/milestone/4).
