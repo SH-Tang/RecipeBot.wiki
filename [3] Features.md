@@ -20,7 +20,7 @@ Do note that the command uses the Discord API which has certain limitations and 
 For more information see [Discord Developer Portal](https://discord.com/developers/docs/resources/channel#embed-object).
 
 # `/recipe`
-This command is invoked by providing a mandatory recipe category and an optional image as an attachment. A dialog spawns once the invocation is succesful and the dialog allows the user to provide the following data for their recipe:
+This command is invoked by providing a mandatory recipe category. A dialog spawns once the invocation is successful and the dialog allows the user to provide the following data for their recipe:
 
 * The title
 * The ingredients
@@ -77,8 +77,6 @@ Similar to the [`/recipe-list`](#recipe-list) command, but filters the available
 # Retrieving recipes
 ## `/recipe-get`
 Retrieves a single recipe based on a given recipe id. This command returns an error message when the id does not exist. To list all the available ids, use the [`/recipe-list`](#recipe-list) or its variants.
-
-Do note that while the [`/recipe`](#recipe) command accepts an image attachment as an argument, this command is not able to retrieve the saved image associated with the recipe. The command will only return the text fields.
 
 # Listing tags
 ## `/tag-list`
