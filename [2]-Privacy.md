@@ -30,7 +30,7 @@ The information is needed for the functionality of the *Bot*. The functionality 
 
 # Can (personal) information be modified or removed?
 
-The *Bot* provides functionality for the *User*, Discord server admins or *Bot Administrators* of their own *Bot* instance to modify or remove data by means of a command. For more information about these options, see:
+The *Bot* provides functionality for the *User* and *Bot Administrators* of their own *Bot* instance to modify or remove data by means of a command. For more information about these options, see:
 
 - [Features](https://github.com/SH-Tang/RecipeBot/wiki/%5B3%5D-Features#user-specific-options)
 - [Admin features](https://github.com/SH-Tang/RecipeBot/wiki/%5B4%5D-Admin-Features)
