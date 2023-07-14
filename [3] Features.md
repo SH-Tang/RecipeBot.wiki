@@ -54,30 +54,52 @@ The following categories are supported:
 
 with the following colour features:
 
-Light mode             |  Dark mode
-:-------------------------:|:-------------------------:
+Light mode                                                                             |  Dark mode
+:-------------------------------------------------------------------------------------:|:-------------------------------------------------------------------------------------:
 ![](https://github.com/SH-Tang/RecipeBot/blob/master/docs/Wiki/Features/LightMode.png) | ![](https://github.com/SH-Tang/RecipeBot/blob/master/docs/Wiki/Features/DarkMode.png)
 
-# `/recipe-list`
+# Listing recipes
+
+## `/recipe-list`
 Lists all the saved recipes:
 
 ![](https://github.com/SH-Tang/RecipeBot/blob/master/docs/Wiki/Features/recipe-list.png)
 
-# `/recipe-list-by-category`
+## `/recipe-list-by-category`
 Similar to the `/recipe-list` command, but filters the available recipes based on the category.
 
-# `/recipe-list-by-tag`
+## `/recipe-list-by-tag`
 Similar to the `/recipe-list` command, but filters the available recipes based on the tag. Use the `/tag-list` command to retrieve all available tags to filter on.
 
-# `/recipe-list-by-tag-id`
+## `/recipe-list-by-tag-id`
 Similar to the `/recipe-list` command, but filters the available recipes based on the tag id. Use the `/tag-list` command to retrieve all available tag ids to filter on.
 
-# `/recipe-get`
+# Retrieving recipes
+## `/recipe-get`
 Retrieves a single recipe based on a given recipe id. This command returns an error message when the id does not exist. To list all the available ids, use the `/recipe-list` or its variants.
 
 Do note that while the `/recipe` command accepts an image attachment as an argument, this command is not able to retrieve the saved image associated with the recipe. The command will only return the text fields.
 
-# `/tag-list`
+# Listing tags
+## `/tag-list`
 Lists all the tags that are saved: 
 
 ![](https://github.com/SH-Tang/RecipeBot/blob/master/docs/Wiki/Features/tag-list.png)
+
+# User specific options
+An user is provided the following options to:
+- Remove one recipe or all their data.
+- Retrieve all the recipes saved by them.
+
+## `/myuserdata-delete-all`
+Deletes all stored user data. The following user data will be removed:
+- The recipes stored by the user invoking the command
+- The author information. This action deletes the user specific Discord Snowflake Id from the storage.
+
+## `/myrecipes-delete`
+Deletes a recipe based on the recipe id from [`/recipe-list`](#recipe-list) associated with the user. The command will fail when:
+- The recipe id does not exist.
+- The recipe corresponding to the recipe id does not belong to the user invoking the command.
+
+## `/myrecipes-list`
+Lists all the recipes associated with the user invoking the command.
