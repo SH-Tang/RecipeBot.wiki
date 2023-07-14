@@ -66,19 +66,19 @@ Lists all the saved recipes:
 ![](https://github.com/SH-Tang/RecipeBot/blob/master/docs/Wiki/Features/recipe-list.png)
 
 ## `/recipe-list-by-category`
-Similar to the `/recipe-list` command, but filters the available recipes based on the category.
+Similar to the [`/recipe-list`](#recipe-list) command, but filters the available recipes based on the category.
 
 ## `/recipe-list-by-tag`
-Similar to the `/recipe-list` command, but filters the available recipes based on the tag. Use the `/tag-list` command to retrieve all available tags to filter on.
+Similar to the [`/recipe-list`](#recipe-list) command, but filters the available recipes based on the tag. Use the [`/tag-list`](#tag-list) command to retrieve all available tags to filter on.
 
 ## `/recipe-list-by-tag-id`
-Similar to the `/recipe-list` command, but filters the available recipes based on the tag id. Use the `/tag-list` command to retrieve all available tag ids to filter on.
+Similar to the [`/recipe-list`](#recipe-list) command, but filters the available recipes based on the tag id. Use the [`/tag-list`](#tag-list) command to retrieve all available tag ids to filter on.
 
 # Retrieving recipes
 ## `/recipe-get`
-Retrieves a single recipe based on a given recipe id. This command returns an error message when the id does not exist. To list all the available ids, use the `/recipe-list` or its variants.
+Retrieves a single recipe based on a given recipe id. This command returns an error message when the id does not exist. To list all the available ids, use the [`/recipe-list`](#recipe-list) or its variants.
 
-Do note that while the `/recipe` command accepts an image attachment as an argument, this command is not able to retrieve the saved image associated with the recipe. The command will only return the text fields.
+Do note that while the [`/recipe`](#recipe) command accepts an image attachment as an argument, this command is not able to retrieve the saved image associated with the recipe. The command will only return the text fields.
 
 # Listing tags
 ## `/tag-list`
@@ -97,7 +97,7 @@ Deletes all stored user data. The following user data will be removed:
 - The author information. This action deletes the user specific Discord Snowflake Id from the storage.
 
 ## `/myrecipes-delete`
-Deletes a recipe based on the recipe id from [`/recipe-list`](#recipe-list) associated with the user. The command will fail when:
+Deletes a recipe based on the recipe id from [`/recipe-list`](#recipe-list) or from [`/myrecipes-list`](#myrecipes-list) associated with the user. The command will fail when:
 - The recipe id does not exist.
 - The recipe corresponding to the recipe id does not belong to the user invoking the command.
 
