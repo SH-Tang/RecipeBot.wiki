@@ -19,7 +19,7 @@ The *Bot Administrators* are responsible, but not limited to, safely hosting the
 # What information does the bot collect?
 The *Bot* currently collects and persists the following information:
 
-- *User* display names.
+- Discord Snowflake Id of the *User*. This is an unique identifier used by Discord for every interacting object, see also [Discord Snowflakes](https://discord.com/developers/docs/reference#snowflakes).
 - Information provided by the *User* by Discord's dialogues when entering recipe information.
 
 # Why is the information needed?
@@ -30,6 +30,7 @@ The information is needed for the functionality of the *Bot*. The functionality 
 
 # Can (personal) information be modified or removed?
 
-The *Bot* currently does not provide any functionality for the *User*, Discord server admins or *Bot Administrators* of their own *Bot* instance to modify or remove data by means of a command. 
+The *Bot* provides functionality for the *User*, Discord server admins or *Bot Administrators* of their own *Bot* instance to modify or remove data by means of a command. For more information about these options, see:
 
-This functionality will be implemented in [Milestone #4](https://github.com/SH-Tang/RecipeBot/milestone/4).
+- [Features](https://github.com/SH-Tang/RecipeBot/wiki/%5B3%5D-Features#user-specific-options)
+- [Admin features](https://github.com/SH-Tang/RecipeBot/wiki/%5B4%5D-Admin-Features)
